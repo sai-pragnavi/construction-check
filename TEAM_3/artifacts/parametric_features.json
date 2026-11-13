@@ -1,0 +1,19 @@
+[
+  "type",
+  "project_city",
+  "project_state",
+  "project_category",
+  "construction_category",
+  "cnt_division",
+  "cnt_item_code",
+  "cnt_subdivision",
+  "cnt_line_items",
+  "cost_per_sf",
+  "cost_per_lf",
+  "cost_per_cy",
+  "cost_per_ton",
+  "cost_per_hr",
+  "other_unit_cost",
+  "project_description",
+  "cost_bin"
+]

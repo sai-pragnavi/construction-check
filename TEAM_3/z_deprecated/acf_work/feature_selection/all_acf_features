@@ -1,0 +1,47 @@
+import json
+import re
+from pathlib import Path
+
+BASE = Path('/Users/emilybingham/Documents/Documents - Bingham\'s MacBook Pro/Practicum/cc_analytics/regression/spring_2026/TEAM_3/acf_work')
+
+notebooks = {
+    'ACF_inflation': BASE / 'inflation_acf/ACF_inflation_adjusted.ipynb',
+    'clustering': BASE / 'inflation_acf/clustering_density_based.ipynb',
+    'materials': BASE / 'inflation_acf/Materials_forecasting.ipynb',
+    'final_model': BASE / 'market_basket_acf/final_model.ipynb'
+}
+
+def extract_features(notebook_path):
+    with open(notebook_path, 'r') as f:
+        nb = json.load(f)
+    
+    columns = set()
+    
+    for cell in nb['cells']:
+        if cell['cell_type'] == 'code' and 'outputs' in cell:
+            for output in cell['outputs']:
+                if 'data' in output and 'text/plain' in output['data']:
+                    text = ''.join(output['data']['text/plain']) if isinstance(output['data']['text/plain'], list) else output['data']['text/plain']
+                    
+                    # Try Index([...]) format
+                    match = re.search(r"Index\(\[(.*?)\],", text, re.DOTALL)
+                    if match:
+                        cols_text = match.group(1)
+                        cols = re.findall(r"'([^']+)'", cols_text)
+                        columns.update(cols)
+                    
+                    # Also try plain list format [...]
+                    elif text.strip().startswith('[') and "'" in text:
+                        cols = re.findall(r"'([^']+)'", text)
+                        columns.update(cols)
+    
+    return sorted(columns)
+
+# Extract from each notebook
+for name, path in notebooks.items():
+    print(f"\n{name}:")
+    features = extract_features(path)
+    print(f"  Features: {len(features)}")
+    # PRINT ALL FEATURES - no truncation
+    for f in features:
+        print(f"    - {f}")

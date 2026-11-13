@@ -1,0 +1,7 @@
+Model,MAPE,MAE,RMSE,R2,ACF Used
+Random Forest,1143.44,49576368.41,62154968.89,-1.2668,Secondary: Baseline ACF Proxy
+Random Forest,292.66,29553668.65,55884561.72,-0.2359,Secondary: Team 3 Predicted ACF
+XGBoost,93.56,25669961.18,54515185.61,-0.4982,Secondary: Baseline ACF Proxy
+XGBoost,145.33,26144387.21,54395605.57,-0.036,Secondary: Team 3 Predicted ACF
+LightGBM,2473.94,107695609.65,112486846.58,-2.7467,Secondary: Baseline ACF Proxy
+LightGBM,529.48,29452317.71,49050179.7,-0.3886,Secondary: Team 3 Predicted ACF

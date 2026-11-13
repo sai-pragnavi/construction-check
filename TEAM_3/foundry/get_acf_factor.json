@@ -1,0 +1,18 @@
+{
+  "name": "get_acf_factor",
+  "description": "Returns the Area Cost Factor (ACF) for a given U.S. city and state. The ACF is a geographic multiplier applied to baseline construction costs to account for regional differences in labor, materials, and hazard risk. Atlanta, GA is the baseline (ACF = 1.0). A value of 1.15 means construction costs 15% more than Atlanta. Always call this tool when a project location is provided before generating a cost estimate. If confidence is medium, inform the user the city was not in training data and the ACF is an approximation.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "city": {
+        "type": "string",
+        "description": "The city where the project is located. Example: 'Atlanta', 'Houston', 'Chicago'."
+      },
+      "state": {
+        "type": "string",
+        "description": "The two-letter U.S. state abbreviation. Example: 'GA', 'TX', 'IL'."
+      }
+    },
+    "required": ["city", "state"]
+  }
+}

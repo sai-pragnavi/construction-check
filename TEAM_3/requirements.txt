@@ -1,0 +1,31 @@
+# Data manipulation
+pandas>=2.0
+numpy>=1.24
+
+# Database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+
+# Machine learning
+scikit-learn>=1.3
+lightgbm>=4.0
+xgboost>=2.0
+
+# Model serialization
+joblib>=1.3
+
+# Excel file support
+openpyxl>=3.1
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+adjustText>=1.0
+
+# Azure / Foundry agent
+azure-ai-agents>=1.0
+azure-identity>=1.15
+
+# Jupyter (for running notebooks)
+jupyter>=1.0
+ipykernel>=6.25

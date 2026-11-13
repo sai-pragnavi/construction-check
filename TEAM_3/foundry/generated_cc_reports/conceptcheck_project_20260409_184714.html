@@ -1,0 +1,226 @@
+<!-- Report template created with AI assistance (Claude, Anthropic 2026) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConceptCheck Report</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            --cc-navy: #1a1a2e;
+            --cc-orange: #e8a838;
+            --cc-bg: #ffffff;
+            --cc-text: #1a1a2e;
+            --cc-text-mid: #3a3a4a;
+            --cc-text-light: #6e6e7a;
+            --cc-border: #e5e3de;
+            --cc-table-stripe: #f7f6f3;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            color: var(--cc-text);
+            background: var(--cc-bg);
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* ── Header ── */
+        .header {
+            background: var(--cc-navy);
+            padding: 20px 0;
+        }
+        .header-inner {
+            max-width: 100%;
+            padding: 0 48px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .header .brand-block {
+            display: flex;
+            flex-direction: column;
+        }
+        .header .brand {
+            font-weight: 700;
+            font-size: 20px;
+            color: #ffffff;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .header .brand span { color: var(--cc-orange); }
+        .header .trust {
+            color: rgba(255,255,255,0.5);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .accent-bar { height: 3px; background: var(--cc-orange); }
+
+        /* ── Container ── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 28px 40px 40px;
+        }
+
+        /* ── Typography ── */
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--cc-navy);
+            line-height: 1.3;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--cc-navy);
+            margin: 24px 0 8px 0;
+            padding-bottom: 4px;
+            border-bottom: 2px solid var(--cc-orange);
+        }
+
+        h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--cc-navy);
+            margin: 14px 0 6px 0;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        p {
+            margin: 0 0 8px 0;
+            color: var(--cc-text-mid);
+        }
+
+        strong { font-weight: 600; color: var(--cc-text); }
+
+        /* ── Lists ── */
+        ul, ol {
+            margin: 4px 0 10px 18px;
+            color: var(--cc-text-mid);
+        }
+        li { margin-bottom: 2px; }
+
+        /* ── Tables ── */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0 16px 0;
+            font-size: 13px;
+        }
+        thead th {
+            background: var(--cc-navy);
+            color: #fff;
+            font-weight: 600;
+            padding: 7px 12px;
+            text-align: left;
+            font-size: 12px;
+        }
+        tbody td {
+            padding: 6px 12px;
+            border-bottom: 1px solid var(--cc-border);
+        }
+        tbody tr:nth-child(even) { background: var(--cc-table-stripe); }
+        tbody tr:last-child td { border-bottom: 2px solid var(--cc-navy); }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: var(--cc-border);
+            margin: 20px 0;
+        }
+
+        /* ── Footer ── */
+        .footer {
+            background: var(--cc-navy);
+            padding: 20px 48px;
+            text-align: center;
+        }
+        .footer-inner { max-width: 860px; margin: 0 auto; }
+        .footer .powered {
+            color: var(--cc-orange);
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 2px;
+        }
+        .footer .model-ver {
+            color: rgba(255,255,255,0.4);
+            font-size: 11px;
+            margin-bottom: 6px;
+        }
+        .footer .tagline {
+            color: rgba(255,255,255,0.45);
+            font-size: 11px;
+            font-style: italic;
+            margin-bottom: 4px;
+        }
+        .footer a {
+            color: var(--cc-orange);
+            text-decoration: none;
+            font-size: 11px;
+        }
+
+        @media print {
+            .header, .footer, .accent-bar {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            body { font-size: 11px; }
+            .container { padding: 16px; }
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-inner">
+            <div class="brand-block">
+                <div class="brand">Construction <span>Check</span></div>
+                <div class="trust">Trust But Verify®</div>
+            </div>
+        </div>
+    </div>
+    <div class="accent-bar"></div>
+
+    <div class="container" id="content"></div>
+
+    <div class="accent-bar"></div>
+    <div class="footer">
+        <div class="footer-inner">
+            <div class="powered">Powered by ConceptCheck™</div>
+            <div class="model-ver" id="model-version"></div>
+            <div class="tagline">Smarter Starts. Stronger Finishes.</div>
+            <a href="https://www.constructioncheck.io">www.constructioncheck.io</a>
+        </div>
+    </div>
+
+    <script>
+        var md = "\n# Mixed-Use Municipal Development Program (Class 5 Cost Estimate)\nPrepared for: Smith Industry  \nDate: April 9th, 2026  \n\n## Project Summary  \n- **Program Name:** Mixed-Use Municipal Development  \n- **Projects Included:**  \n  - Nashville City Hall (Courthouse/Civic Building)  \n  - Boise Water Treatment Facility  \n  - Hotel Las Vegas  \n- **Location(s):** Nashville, TN; Boise, ID; Las Vegas, NV  \n- **Construction Type:** New Construction  \n- **Estimated Cost (Program Total):** $132,112,139  \n\n## Program Overview  \nThis mixed-use municipal development consists of three major projects:  \n\n1. **Nashville City Hall:** A city hall serving as a civic and courthouse building, located in Nashville, TN. Budget range $25\u201350M.  \n2. **Boise Water Treatment Facility:** A municipal facility dedicated to treating and managing water resources in Boise, ID. Budget range $10\u201325M.  \n3. **Hotel Las Vegas:** A new commercial lodging facility designed to enhance Las Vegas's hospitality infrastructure. Budget range $50\u2013100M.  \n\n## Cost Estimate Classification  \n- **Estimate Class:** Class 5 (Conceptual)  \n- **Accuracy Range:** \u221250% to +100%  \n- **Program Total:**  \n  - **Adjusted Low:** $118,554,989  \n  - **Adjusted Mid:** $132,112,139  \n  - **Adjusted High:** $180,542,789  \n\n### Project-Level Details  \n\n#### Nashville City Hall  \n- **Baseline Mid (pre-ACF):** $28,962,870  \n- **Area Cost Factor (ACF):** 0.8946 (State fallback)  \n- **Adjusted Costs:**  \n  - Low: $24,110,420  \n  - Mid: $25,920,748  \n  - High: $39,554,552  \n- **Confidence:** Medium  \n\n#### Boise Water Treatment Facility  \n- **Baseline Mid (pre-ACF):** $15,639,450  \n- **Area Cost Factor (ACF):** 1.0420 (State fallback)  \n- **Adjusted Costs:**  \n  - Low: $11,986,098  \n  - Mid: $16,299,866  \n  - High: $23,749,189  \n- **Confidence:** Medium  \n\n#### Hotel Las Vegas  \n- **Baseline Mid (pre-ACF):** $72,798,328  \n- **Area Cost Factor (ACF):** 1.2356 (Model-based)  \n- **Adjusted Costs:**  \n  - Low: $82,457,471  \n  - Mid: $89,891,525  \n  - High: $117,239,048  \n- **Confidence:** High  \n\n## Top Cost Drivers  \n- Cost Category Distribution for Projects  \n- Cost bins specific to each location and ACF-based adjustments  \n- Project complexity requiring elevated contingencies at Class 5 level  \n\n## Delivery Method Justification  \n**Recommendation:** Design-Build  \nDesign-Build supports integration across all projects within the program, reducing lead times and streamlining communication between major stakeholders.  \n\n## Procurement Method Justification  \n**Recommendation:** Competitive Bid  \nGiven the public-facing nature of this program, Competitive Bid enhances transparency and opens opportunities to gauge market options for major contractors.  \n\n## AI Feedback on Delivery + Procurement Combination  \n### Strengths  \n- Simplifies program management, especially for diverse project types  \n- Supports optimal cost control while prioritizing public accountability  \n\n### Considerations  \n- Requires strong leadership and oversight to align varying scopes  \n- Multiple contractors with different timelines may cause scheduling challenges  \n\n### Recommendations  \n- Implement centralized program management tools  \n- Regular stakeholder check-ins for budget and timeline fidelity  \n\n## Cost Breakdown  \n| Component                | Estimated Cost | Basis of Estimate      |  \n|--------------------------|----------------|-------------------------|  \n| Nashville City Hall      | $25,920,748    | Adjusted parametric midpoint |  \n| Boise Water Facility     | $16,299,866    | Adjusted parametric midpoint |  \n| Las Vegas Hotel          | $89,891,525    | Adjusted parametric midpoint |  \n| **Total Program Cost**   | **$132,112,139** |                         |  \n\n## CSI Division Cost Breakdown  \n| CSI Division             | Description              | % Allocation | Estimated Cost |  \n|--------------------------|--------------------------|--------------|----------------|  \n| Division 01              | General Requirements     | 12%          | $15,853,457    |  \n| Division 02              | Existing Conditions      | 3%           | $3,963,364     |  \n| Division 03\u201305           | Concrete / Metals        | 22%          | $29,064,671    |  \n| Division 06\u201309           | Finishes                 | 18%          | $23,780,184    |  \n| Division 10\u201314           | Special Systems          | 19%          | $25,101,306    |  \n| Division 15\u201320           | Mechanical / Electrical  | 20%          | $26,422,428    |  \n| Division 21\u201333           | Utilities + Site         | 6%           | $7,926,729     |  \n| **Total**                |                          | **100%**     | **$132,112,139** |  \n\n### Notes on CSI Division Allocation  \n- Allocations based on industry benchmarks for each project type  \n- Subject to refinement in later phases  \n\n## Timeline Estimates  \n| Phase                   | Duration               |  \n|-------------------------|------------------------|  \n| Design and Engineering  | 12 months             |  \n| Procurement             | 4 months              |  \n| Construction            | 20 months             |  \n| Total Duration          | 36 months             |  \n\n## Key Considerations  \n- Regional labor availability influencing costs  \n- Public approval timelines and regulatory reviews  \n\n## Budget Considerations  \n- Elevated contingency for Class 5 (-50% / +100%)  \n- Funding structures leveraging federal grants and municipal programs  \n\n## Required Resources  \n- Centralized program coordination team  \n- Multi-disciplinary contractors to meet technical and geographic diversity  \n\n## Potential Challenges  \n- Regulatory permitting delays, especially for water treatment  \n- Labor shortages in high-demand Las Vegas market  \n\n## Next Steps  \n- Conduct detailed feasibility studies for each project  \n- Refine estimates to Class 4 with enhanced scope definition  \n- Initiate early procurement planning across all divisions  \n\n## Disclaimer  \nThis is a Class 5 cost estimate per AACEI Recommended Practice (0\u20132% definition). Accuracy range \u221250% / +100%. Actual costs may vary.  \n\n### AI-Generated Insight Notice  \nThis report was generated with AI and current Construction Check data. Trust but verify.  \n\n---\n\n\n**Model Version:** team3_parametric_rf_v1 | team3_acf_lgbm_v1";
+        marked.setOptions({ gfm: true, breaks: false });
+        document.getElementById('content').innerHTML = marked.parse(md);
+
+        // Extract model version from content, format for footer, remove from body
+        var versionMatch = md.match(/\*\*Model Version:\*\*\s*(.+)/);
+        if (versionMatch) {
+            var versions = versionMatch[1].trim().replace(/\|/g, 'and');
+            document.getElementById('model-version').textContent = 'Model Versions: ' + versions;
+            // Remove the model version line from the rendered body
+            var content = document.getElementById('content');
+            content.innerHTML = content.innerHTML.replace(/<p><strong>Model Version:<\/strong>[^<]*<\/p>/, '');
+        }
+    </script>
+
+</body>
+</html>

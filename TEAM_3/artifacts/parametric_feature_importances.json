@@ -1,0 +1,386 @@
+[
+  {
+    "feature": "cost_bin_1-5M",
+    "importance": 0.2724
+  },
+  {
+    "feature": "cost_bin_<1M",
+    "importance": 0.2507
+  },
+  {
+    "feature": "cost_bin_5-10M",
+    "importance": 0.1054
+  },
+  {
+    "feature": "cnt_line_items",
+    "importance": 0.0969
+  },
+  {
+    "feature": "cost_bin_10-25M",
+    "importance": 0.0835
+  },
+  {
+    "feature": "cost_bin_50-100M",
+    "importance": 0.062
+  },
+  {
+    "feature": "cost_bin_100M+",
+    "importance": 0.047
+  },
+  {
+    "feature": "other_unit_cost",
+    "importance": 0.0236
+  },
+  {
+    "feature": "cost_bin_25-50M",
+    "importance": 0.0222
+  },
+  {
+    "feature": "cnt_subdivision",
+    "importance": 0.0056
+  },
+  {
+    "feature": "cnt_division",
+    "importance": 0.0039
+  },
+  {
+    "feature": "project_category_Transportation",
+    "importance": 0.0039
+  },
+  {
+    "feature": "cnt_item_code",
+    "importance": 0.0038
+  },
+  {
+    "feature": "type_Aviation",
+    "importance": 0.0016
+  },
+  {
+    "feature": "tfidf_improvements",
+    "importance": 0.0013
+  },
+  {
+    "feature": "tfidf_replacement",
+    "importance": 0.0013
+  },
+  {
+    "feature": "tfidf_35",
+    "importance": 0.0011
+  },
+  {
+    "feature": "cost_per_hr",
+    "importance": 0.001
+  },
+  {
+    "feature": "tfidf_marta",
+    "importance": 0.0009
+  },
+  {
+    "feature": "cost_per_lf",
+    "importance": 0.0007
+  },
+  {
+    "feature": "tfidf_22",
+    "importance": 0.0007
+  },
+  {
+    "feature": "cost_per_sf",
+    "importance": 0.0006
+  },
+  {
+    "feature": "cost_per_cy",
+    "importance": 0.0005
+  },
+  {
+    "feature": "project_category_Civil",
+    "importance": 0.0005
+  },
+  {
+    "feature": "tfidf_cd",
+    "importance": 0.0005
+  },
+  {
+    "feature": "cost_per_ton",
+    "importance": 0.0004
+  },
+  {
+    "feature": "type_Subways",
+    "importance": 0.0004
+  },
+  {
+    "feature": "construction_category_Commercial",
+    "importance": 0.0004
+  },
+  {
+    "feature": "tfidf_analysis",
+    "importance": 0.0004
+  },
+  {
+    "feature": "tfidf_estimate",
+    "importance": 0.0004
+  },
+  {
+    "feature": "type_Airport Runways/Taxiway",
+    "importance": 0.0003
+  },
+  {
+    "feature": "type_Bridges & Culverts",
+    "importance": 0.0003
+  },
+  {
+    "feature": "type_Defined Purpose Office Building",
+    "importance": 0.0003
+  },
+  {
+    "feature": "project_category_Offices & Warehouses",
+    "importance": 0.0003
+  },
+  {
+    "feature": "construction_category_Civil, Infrastructure & Landscaping",
+    "importance": 0.0003
+  },
+  {
+    "feature": "tfidf_09",
+    "importance": 0.0003
+  },
+  {
+    "feature": "tfidf_2023",
+    "importance": 0.0003
+  },
+  {
+    "feature": "tfidf_40",
+    "importance": 0.0003
+  },
+  {
+    "feature": "tfidf_9l",
+    "importance": 0.0003
+  },
+  {
+    "feature": "tfidf_airfield",
+    "importance": 0.0003
+  },
+  {
+    "feature": "type_Sidewalks, Curbs & Gutters",
+    "importance": 0.0002
+  },
+  {
+    "feature": "project_category_Industrial",
+    "importance": 0.0002
+  },
+  {
+    "feature": "tfidf_2020",
+    "importance": 0.0002
+  },
+  {
+    "feature": "tfidf_60",
+    "importance": 0.0002
+  },
+  {
+    "feature": "tfidf_dekalb",
+    "importance": 0.0002
+  },
+  {
+    "feature": "tfidf_station",
+    "importance": 0.0002
+  },
+  {
+    "feature": "type_Airport Electronic Maintenance",
+    "importance": 0.0001
+  },
+  {
+    "feature": "type_Fire Stations",
+    "importance": 0.0001
+  },
+  {
+    "feature": "type_Parking Garages (free-standing)",
+    "importance": 0.0001
+  },
+  {
+    "feature": "project_category_Government",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_03",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_10",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_2019",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_30",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_bid",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_building",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_clayton",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_construction",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_cost",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_county",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_lc2",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_pavement",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_ramp",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_room",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_south",
+    "importance": 0.0001
+  },
+  {
+    "feature": "tfidf_tab",
+    "importance": 0.0001
+  },
+  {
+    "feature": "type_Churches",
+    "importance": 0.0
+  },
+  {
+    "feature": "type_Courthouses",
+    "importance": 0.0
+  },
+  {
+    "feature": "type_Electrical Work",
+    "importance": 0.0
+  },
+  {
+    "feature": "type_Hotel",
+    "importance": 0.0
+  },
+  {
+    "feature": "type_Municipal Water and Wastewater Facilities",
+    "importance": 0.0
+  },
+  {
+    "feature": "type_Parks & Landscaping",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_city_Atlanta",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_state_GA",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_category_Electrical & Mechanical",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_category_Hotels & Motels",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_category_Religious",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_category_Site Work & Landscaping",
+    "importance": 0.0
+  },
+  {
+    "feature": "project_category_Water & Sewer",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_001",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_003",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_00m",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_19",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_2017",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_excel",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_final",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_ifb",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_lc1",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_lc3",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_owners",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_park",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_repairs",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_road",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_rw",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_snapfinger",
+    "importance": 0.0
+  },
+  {
+    "feature": "tfidf_tw",
+    "importance": 0.0
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "name": "get_parametric_estimate",
+  "description": "Estimates total construction cost for a project using a parametric machine learning model based on project type, category, location, budget range, and project description.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "type": {
+        "type": "string",
+        "description": "Project type, such as Aviation, Commercial, Infrastructure, or other supported type."
+      },
+      "project_city": {
+        "type": "string",
+        "description": "City where the project is located."
+      },
+      "project_state": {
+        "type": "string",
+        "description": "Two-letter U.S. state code where the project is located."
+      },
+      "project_category": {
+        "type": "string",
+        "description": "Project category, such as Transportation, Institutional, Residential, or other supported category."
+      },
+      "construction_category": {
+        "type": "string",
+        "description": "Construction category for the project."
+      },
+      "cost_bin": {
+        "type": "string",
+        "description": "Estimated project budget range. Expected values include <1M, 1-5M, 5-10M, 10-25M, 25-50M, 50-100M, or 100M+."
+      },
+      "project_description": {
+        "type": "string",
+        "description": "Free-text description of the project scope, work type, and any notable requirements."
+      }
+    },
+    "required": [
+      "type",
+      "project_city",
+      "project_state",
+      "project_category",
+      "construction_category",
+      "cost_bin"
+    ]
+  }
+}

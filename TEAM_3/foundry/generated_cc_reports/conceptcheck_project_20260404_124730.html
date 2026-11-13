@@ -1,0 +1,226 @@
+<!-- Report template created with AI assistance (Claude, Anthropic 2026) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConceptCheck Report</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            --cc-navy: #1a1a2e;
+            --cc-orange: #e8a838;
+            --cc-bg: #ffffff;
+            --cc-text: #1a1a2e;
+            --cc-text-mid: #3a3a4a;
+            --cc-text-light: #6e6e7a;
+            --cc-border: #e5e3de;
+            --cc-table-stripe: #f7f6f3;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            color: var(--cc-text);
+            background: var(--cc-bg);
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* ── Header ── */
+        .header {
+            background: var(--cc-navy);
+            padding: 20px 0;
+        }
+        .header-inner {
+            max-width: 100%;
+            padding: 0 48px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .header .brand-block {
+            display: flex;
+            flex-direction: column;
+        }
+        .header .brand {
+            font-weight: 700;
+            font-size: 20px;
+            color: #ffffff;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .header .brand span { color: var(--cc-orange); }
+        .header .trust {
+            color: rgba(255,255,255,0.5);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .accent-bar { height: 3px; background: var(--cc-orange); }
+
+        /* ── Container ── */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 28px 40px 40px;
+        }
+
+        /* ── Typography ── */
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--cc-navy);
+            line-height: 1.3;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--cc-navy);
+            margin: 24px 0 8px 0;
+            padding-bottom: 4px;
+            border-bottom: 2px solid var(--cc-orange);
+        }
+
+        h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--cc-navy);
+            margin: 14px 0 6px 0;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        p {
+            margin: 0 0 8px 0;
+            color: var(--cc-text-mid);
+        }
+
+        strong { font-weight: 600; color: var(--cc-text); }
+
+        /* ── Lists ── */
+        ul, ol {
+            margin: 4px 0 10px 18px;
+            color: var(--cc-text-mid);
+        }
+        li { margin-bottom: 2px; }
+
+        /* ── Tables ── */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0 16px 0;
+            font-size: 13px;
+        }
+        thead th {
+            background: var(--cc-navy);
+            color: #fff;
+            font-weight: 600;
+            padding: 7px 12px;
+            text-align: left;
+            font-size: 12px;
+        }
+        tbody td {
+            padding: 6px 12px;
+            border-bottom: 1px solid var(--cc-border);
+        }
+        tbody tr:nth-child(even) { background: var(--cc-table-stripe); }
+        tbody tr:last-child td { border-bottom: 2px solid var(--cc-navy); }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: var(--cc-border);
+            margin: 20px 0;
+        }
+
+        /* ── Footer ── */
+        .footer {
+            background: var(--cc-navy);
+            padding: 20px 48px;
+            text-align: center;
+        }
+        .footer-inner { max-width: 860px; margin: 0 auto; }
+        .footer .powered {
+            color: var(--cc-orange);
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 2px;
+        }
+        .footer .model-ver {
+            color: rgba(255,255,255,0.4);
+            font-size: 11px;
+            margin-bottom: 6px;
+        }
+        .footer .tagline {
+            color: rgba(255,255,255,0.45);
+            font-size: 11px;
+            font-style: italic;
+            margin-bottom: 4px;
+        }
+        .footer a {
+            color: var(--cc-orange);
+            text-decoration: none;
+            font-size: 11px;
+        }
+
+        @media print {
+            .header, .footer, .accent-bar {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            body { font-size: 11px; }
+            .container { padding: 16px; }
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-inner">
+            <div class="brand-block">
+                <div class="brand">Construction <span>Check</span></div>
+                <div class="trust">Trust But Verify®</div>
+            </div>
+        </div>
+    </div>
+    <div class="accent-bar"></div>
+
+    <div class="container" id="content"></div>
+
+    <div class="accent-bar"></div>
+    <div class="footer">
+        <div class="footer-inner">
+            <div class="powered">Powered by ConceptCheck™</div>
+            <div class="model-ver" id="model-version"></div>
+            <div class="tagline">Smarter Starts. Stronger Finishes.</div>
+            <a href="https://www.constructioncheck.io">www.constructioncheck.io</a>
+        </div>
+    </div>
+
+    <script>
+        var md = "\n# Atlanta Hotel Downtown (Class 5 Cost Estimate)\nPrepared for: Smith Industries  \nDate: April 4, 2026  \n\n## Project Summary\n- **Project Type:** Hotel  \n- **Project / Program:** Lodging  \n- **Project Roles:** TBD  \n- **Location:** Atlanta, GA  \n- **Construction Type(s):** New Construction  \n- **Technical Level:** TBD  \n- **Estimated Cost:** $15,639,450  \n\n## Project Overview\nSmith Industries intends to construct a new full-service hotel in downtown Atlanta, GA. The facility will include approximately 150 guest rooms, a lobby, a restaurant, conference facilities, a fitness center, and a parking structure. The total square footage is estimated at 130,000.\n\n## Cost Estimate Classification\n- **Estimate Class:** Class 5 (Conceptual)  \n- **Accuracy Range:** \u221250% to +100%  \n- **Low Estimate:** $11,510,432  \n- **Mid Estimate:** $15,639,450  \n- **High Estimate:** $22,784,271  \n- **Baseline Mid (pre-ACF):** $15,639,450  \n- **Area Cost Factor (ACF):** 1.0 (Baseline for Atlanta, GA)  \n- **Confidence:** Medium  \n\n## Top Cost Drivers\n1. Budget range classification (\"cost_bin_10-25M\")  \n2. Budget range classifications for other bins (1-5M, <1M, and 5-10M)  \n3. Number of unique line items in a typical scope  \n\n## Delivery Method Justification\nDelivery method was not specified by the user. Based on project type and scope, **Design-Build** is recommended to facilitate better integration of the design and construction phases and to streamline communication for this large-scale hospitality project. Design-Build ensures coordination for complex functions such as parking, conference facilities, and restaurant areas.\n\n## Procurement Method Justification\nProcurement method was not specified by the user. Based on typical practices for hotel construction projects, **Competitive Bid** is recommended to ensure cost efficiency while maintaining quality expectations.\n\n## AI Feedback on Delivery + Procurement Combination\n### Strengths\n- Design-Build coupled with Competitive Bid offers an optimal mix of streamlined project management and cost control.  \n- Such a setup can mitigate risks tied to design changes during execution.  \n\n### Considerations\n- Competitive Bid might limit direct collaboration with contractors early in the design process.  \n- Additional oversight may be required to ensure quality alignment with standards.  \n\n### Recommendations\n- Conduct preliminary contractor assessments to identify qualified firms for the bidding process.  \n- Utilize BIM (Building Information Modeling) for better visualization and project tracking throughout phases.  \n\n## Cost Breakdown\n| Component                         | Estimated Cost | Basis of Estimate             |  \n| --------------------------------- | -------------- | ----------------------------- |  \n| Direct Construction Costs         | $11,750,000    | Industry Benchmark            |  \n| Indirect Costs (Design, Permitting) | $2,300,000     | % Allocation of Total         |  \n| Contingency                        | $1,589,450     | 10% of Mid Estimate           |  \n| Other Costs (Insurance, PM Fees)  | $850,000       | Past Similar Project Data     |  \n| **Total**                         | **$15,639,450** |                               |  \n\n## CSI Division Cost Breakdown\n| CSI Division | Description                | % Allocation | Estimated Cost |  \n| ------------ | -------------------------- | ------------ | -------------- |  \n| 01           | General Conditions         | 10%          | $1,563,945     |  \n| 02           | Existing Conditions         | 3%           | $469,184       |  \n| 03           | Concrete                    | 15%          | $2,345,918     |  \n| 04           | Masonry                     | 7%           | $1,094,762     |  \n| 05           | Metals                      | 8%           | $1,251,156     |  \n| 06           | Woods, Plastics, Composites | 6%           | $938,367       |  \n| 07           | Thermal & Moisture Protection | 5%          | $781,973       |  \n| 08           | Openings                    | 5%           | $781,973       |  \n| 09           | Finishes                    | 12%          | $1,876,734     |  \n| 10\u201354        | Other Specialty Divisions   | 18%          | $2,814,301     |  \n| **Total**    |                            | **100%**     | **$15,639,450** |  \n\n### Notes on CSI Division Allocation\n- Allocations based on hotel industry benchmarks.  \n- Subject to change during detailed design and procurement phases.  \n\n## Timeline Estimates\n| Phase              | Duration             |  \n| ------------------- | ------------------- |  \n| Design Development | 5 months             |  \n| Permitting          | 3 months             |  \n| Construction        | 18 months            |  \n| Commissioning       | 2 months             |  \n| **Total Duration** | **28 months**       |  \n\n## Key Considerations\n- Premium material selection for conference and restaurant spaces may increase costs.  \n- Coordination with local permitting authorities should begin early given scope complexity.  \n- Potential impacts of labor availability in the region.\n\n## Budget Considerations\n- Use of contingencies allows for flexibility.  \n- Focus on cost control for non-critical elements without reducing quality.\n\n## Required Resources\n- Integrated project team including architect, contractor, and hospitality consultant.  \n- Advanced energy modeling to ensure compliance with sustainability standards.  \n\n## Potential Challenges\n- Permitting delays due to urban location.  \n- Risks associated with fluctuating material prices.  \n- Coordination of high-quality finishes across multiple spaces.\n\n## Next Steps\n1. Approve initial cost estimate and project scope for design.  \n2. Conduct geotechnical surveys for the parking structure construction.  \n3. Initiate RFPs (Request for Proposals) for design-build contractors.  \n\n## Disclaimer\nThis is a Class 5 cost estimate per AACEI Recommended Practice (0\u20132% definition). Accuracy range \u221250% / +100%. Actual costs may vary.\n\n### AI-Generated Insight Notice\nThis report was generated with AI and current Construction Check data. Trust but verify.\n\n---\n\n\n**Model Version:** team3_parametric_rf_v1 | team3_acf_lgbm_v1";
+        marked.setOptions({ gfm: true, breaks: false });
+        document.getElementById('content').innerHTML = marked.parse(md);
+
+        // Extract model version from content, format for footer, remove from body
+        var versionMatch = md.match(/\*\*Model Version:\*\*\s*(.+)/);
+        if (versionMatch) {
+            var versions = versionMatch[1].trim().replace(/\|/g, 'and');
+            document.getElementById('model-version').textContent = 'Model Versions: ' + versions;
+            // Remove the model version line from the rendered body
+            var content = document.getElementById('content');
+            content.innerHTML = content.innerHTML.replace(/<p><strong>Model Version:<\/strong>[^<]*<\/p>/, '');
+        }
+    </script>
+
+</body>
+</html>
