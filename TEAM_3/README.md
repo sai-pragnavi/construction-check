@@ -57,9 +57,9 @@ This project requires a local database credentials file to connect to the databa
 2. Create a local configuration file by copying the template:
         cp notebooks/db_config_template.py notebooks/db_config.py
 3. Open notebooks/db_config.py and fill in your own database credentials:
-    'host': 'ccdl-gold.postgres.database.azure.com', 
-    'port': '5432',
-    'database': 'cc_gold',
+    'host': '', 
+    'port': '',
+    'database': '',
     'username': 'USERNAME',  # Your username
     'password': 'PASSWORD'   # Add your password
 
@@ -77,13 +77,7 @@ You only need to re-register the agent if you've made changes to the system prom
 
 ## Repository Structure
 ```
-CC_ANALYTICS/
-└── regression/
-    ├── fall_2025/
-    │   └── (previous semester work)
-    └── spring_2026/
-        ├── ab_regression/
-        └── TEAM_3/                          # Team 3 Workspace
+        TEAM_3/                          # Team 3 Workspace
             ├── artifacts/                    # Saved models, outputs, results
             ├── data/                         # data sources
             ├── foundry/                      # Azure Foundry setup 
